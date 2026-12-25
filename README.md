@@ -2,7 +2,7 @@
 <h1 align="center">👋 Hello, I'm Ebraam Saber</h1>
 
 <h3 align="center">
-  Software Developer | Data Analyst | Data Scientist
+  Data Analyst | Data Scientist | Software Developer
 </h3>
 
 <p align="center">
